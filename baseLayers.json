@@ -1,0 +1,802 @@
+[
+    {
+        "name": "天地图矢量",
+        "group": "全国地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://t{s}.tianditu.gov.cn/DataServer?T=vec_w&X={x}&Y={y}&L={z}",
+                "subdomains": [
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "serverType": "tileLayer"
+            },
+            {
+                "url": "https://t{s}.tianditu.gov.cn/DataServer?T=cva_w&X={x}&Y={y}&L={z}",
+                "subdomains": [
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "天地图矢量",
+        "group": "全国地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "无注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://t{s}.tianditu.gov.cn/DataServer?T=vec_w&X={x}&Y={y}&L={z}",
+                "subdomains": [
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "天地图地形",
+        "group": "全国地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://t{s}.tianditu.gov.cn/DataServer?T=ter_w&X={x}&Y={y}&L={z}",
+                "subdomains": [
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "serverType": "tileLayer"
+            },
+            {
+                "url": "https://t{s}.tianditu.gov.cn/DataServer?T=cta_w&X={x}&Y={y}&L={z}",
+                "subdomains": [
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "天地图地形",
+        "group": "全国地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "无注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://t{s}.tianditu.gov.cn/DataServer?T=ter_w&X={x}&Y={y}&L={z}",
+                "subdomains": [
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "天地图影像",
+        "group": "全国地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://t{s}.tianditu.gov.cn/DataServer?T=img_w&X={x}&Y={y}&L={z}",
+                "subdomains": [
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "serverType": "tileLayer"
+            },
+            {
+                "url": "https://t{s}.tianditu.gov.cn/DataServer?T=cia_w&X={x}&Y={y}&L={z}",
+                "subdomains": [
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "天地图影像",
+        "group": "全国地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "无注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://t{s}.tianditu.gov.cn/DataServer?T=img_w&X={x}&Y={y}&L={z}",
+                "subdomains": [
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "高德矢量",
+        "group": "高德底图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}",
+                "subdomains": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "高德矢量",
+        "group": "高德底图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "无注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://wprd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&style=7&x={x}&y={y}&z={z}&scl=1&ltype=2",
+                "subdomains": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "高德影像",
+        "group": "高德底图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://webst0{s}.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}",
+                "subdomains": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ],
+                "serverType": "tileLayer"
+            },
+            {
+                "url": "https://webst0{s}.is.autonavi.com/appmaptile?style=8&x={x}&y={y}&z={z}",
+                "subdomains": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "高德影像",
+        "group": "高德底图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "无注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "https://webst0{s}.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}",
+                "subdomains": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ],
+                "serverType": "tileLayer"
+            }
+        ]
+    },
+    {
+        "name": "黑白图",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cli48z2wi00x001r8dtt9hqqt",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "户外无地形",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxl2w3d003o01pd8sbn7tob",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "户外",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljwnw7hn009h01py45is53ov",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "小雪",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxx2f1x003n01qr05x7esv4",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "中国红",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxpazx7003x01pfcubtbbpa",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "小寒",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxwx9s7000m01r8hs9jbwcd",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "冬至",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxwqvn3004c01pdemuc402j",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "大雪",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxwjue8003o01o815l02wlf",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "大寒",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxwept5003n01o83i7g1nrz",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "小满",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxw1jw1003l01o8dr99df5n",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "秋分",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxvutcl004001pf3mhnbi0t",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "芒种",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxvnksl003j01qyg8uv26sk",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "惊蛰",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxvgsrz003b01pe8uqfa233",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "雨水",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxvc6i1003a01pe7qhi6g12",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "寒露",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxrmnl6003k01qyetplcpku",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "春分",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxrew8q003701pe099bc7ep",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "处暑",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxr8wdj000h01r85ry025xi",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "白露",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxr2h19003g01qra11r2iky",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "立春",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxqkpjo003c01o89wda5321",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "夜间交通",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxqfrhc003b01o86mjz0xn4",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "日间交通",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxqafy5003a01o82hcx0gg2",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "蓝图",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxq331s000e01r554oj2v6w",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "城市红线",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxpq0i2003z01pf58bt0j9g",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "清新",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxpkoar003j01pk6rbyd5vk",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "静谧",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxoy4f1003h01pk9ommb0nq",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "导航",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxly6mu003u01pdg92537lu",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "单色",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxlfyc1003101pebvjf9859",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    },
+    {
+        "name": "街道",
+        "group": "创意地图",
+        "opacity": 1,
+        "checked": false,
+        "tags": [
+            "有注记"
+        ],
+        "iconUrl": "",
+        "layerOptions": [
+            {
+                "url": "mapbox://styles/saberw/cljxlf68b003801qy5f7z947z",
+                "subdomains": [],
+                "serverType": "vectorLayer",
+                "source": "mapboxgl"
+            }
+        ]
+    }
+]
